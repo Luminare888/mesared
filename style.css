@@ -37,7 +37,6 @@ body{
     align-items:center;
 
     transition:.45s;
-    margin-top: 20px;
 
 }
 
@@ -55,9 +54,10 @@ body{
 
     width:92%;
 
-    max-width:1500px;
+    max-width:1200px;
 
     pointer-events:none;
+    margin-top: -80px;
 
 }
 
@@ -167,9 +167,9 @@ body{
     width:100px;
     background-size: 100%;
 
-    left:19.3%;
+    left:25%;
 
-    top:49.4%;
+    top:45.4%;
 
     transform:translateY(-50%);
 
@@ -182,9 +182,9 @@ body{
     height: 75px;
     width:100px;
     background-size: 100%;
-    right:17.4%;
+    right:22.8%;
 
-    top:45.5%;
+    top:41.5%;
 
     transform:translateX(-50%);
 
@@ -197,7 +197,7 @@ body{
     background-size: 100%;
     left:51.5%;
 
-    bottom:20.2%;
+    bottom:30.2%;
 
     transform:translateX(-50%);
 
@@ -363,4 +363,3 @@ body{
     padding:12px 20px;
 
 }
-
